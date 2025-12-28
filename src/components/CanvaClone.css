@@ -1,0 +1,1627 @@
+/* ========================================
+   CANVA CLONE STYLES
+======================================== */
+
+.canva-clone {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: #f5f5f5;
+}
+
+/* ========================================
+   HEADER
+======================================== */
+.canva-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 24px;
+  background: #7c3aed;
+  color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  z-index: 100;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.header-center {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 800;
+  font-size: 20px;
+  padding-right: 24px;
+  border-right: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.file-menu {
+  display: flex;
+  gap: 8px;
+}
+
+.header-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.header-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.header-btn.icon-btn {
+  padding: 8px;
+  min-width: 36px;
+  justify-content: center;
+}
+
+.project-name {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+  padding: 8px 12px;
+  color: white;
+  font-size: 14px;
+  min-width: 200px;
+  outline: none;
+}
+
+.project-name:focus {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.save-status {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.save-status.saving {
+  color: #fbbf24;
+}
+
+.save-status.saved {
+  color: #34d399;
+}
+
+.spinner {
+  width: 12px;
+  height: 12px;
+  border: 2px solid rgba(251, 191, 36, 0.3);
+  border-top: 2px solid #fbbf24;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* ========================================
+   BODY LAYOUT
+======================================== */
+.canva-body {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+/* ========================================
+   LEFT SIDEBAR
+======================================== */
+.left-sidebar {
+  width: 80px;
+  background: #ffffff;
+  border-right: 1px solid #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  padding: 16px 0;
+}
+
+.tool-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tool-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 8px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  margin: 0 8px;
+  transition: all 0.2s ease;
+  color: #6b7280;
+}
+
+.tool-btn:hover {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.tool-btn.active {
+  background: #ede9fe;
+  color: #7c3aed;
+}
+
+.tool-btn span {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* ========================================
+   CONTENT PANEL
+======================================== */
+.content-panel {
+  width: 300px;
+  background: #ffffff;
+  border-right: 1px solid #e5e7eb;
+  overflow-y: auto;
+}
+
+.panel-content {
+  padding: 24px;
+}
+
+.panel-content h3 {
+  margin: 0 0 20px 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+/* Templates */
+.templates-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.template-card {
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 2px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.template-card:hover {
+  border-color: #7c3aed;
+  transform: translateY(-2px);
+}
+
+.template-card img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+}
+
+.template-card p {
+  padding: 12px;
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+  background: #f9fafb;
+}
+
+/* Text Options */
+.text-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.text-style-btn {
+  padding: 16px;
+  background: #f9fafb;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.2s ease;
+}
+
+.text-style-btn:hover {
+  border-color: #7c3aed;
+  background: #faf5ff;
+}
+
+/* Images */
+.images-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.image-card {
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 2px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.image-card:hover {
+  border-color: #7c3aed;
+  transform: scale(1.02);
+}
+
+.image-card img {
+  width: 100%;
+  height: 100px;
+  object-fit: cover;
+}
+
+/* Shapes */
+.shapes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.shape-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 20px;
+  background: #f9fafb;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.shape-btn:hover {
+  border-color: #7c3aed;
+  background: #faf5ff;
+}
+
+.shape-preview {
+  width: 40px;
+  height: 40px;
+  background: #7c3aed;
+}
+
+.shape-preview.rectangle {
+  border-radius: 4px;
+}
+
+.shape-preview.circle {
+  border-radius: 50%;
+}
+
+/* Upload */
+.upload-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 40px 20px;
+  border: 2px dashed #d1d5db;
+  border-radius: 12px;
+  text-align: center;
+  color: #6b7280;
+}
+
+.upload-btn {
+  padding: 12px 24px;
+  background: #7c3aed;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.upload-btn:hover {
+  background: #6d28d9;
+}
+
+/* ========================================
+   CANVAS AREA
+======================================== */
+.canvas-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: #f5f5f5;
+  overflow: hidden;
+}
+
+.canvas-toolbar {
+  display: flex;
+  justify-content: center;
+  padding: 12px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.zoom-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 6px 12px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+}
+
+.zoom-controls button {
+  width: 32px;
+  height: 32px;
+  background: none;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
+
+.zoom-controls button:hover {
+  background: #f3f4f6;
+}
+
+.canvas-container {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: auto;
+  padding: 40px;
+}
+
+.canvas {
+  width: 800px;
+  height: 600px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  position: relative;
+  transform-origin: center;
+}
+
+/* ========================================
+   CANVAS ELEMENTS
+======================================== */
+.canvas-element {
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.canvas-element:hover {
+  border-color: #7c3aed;
+}
+
+.canvas-element.selected {
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 2px rgba(124, 58, 237, 0.2);
+}
+
+.element-controls {
+  position: absolute;
+  top: -16px;
+  right: -16px;
+  display: flex;
+  gap: 8px;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+  z-index: 100;
+}
+
+/* Show controls on hover or when selected */
+.canvas-element:hover .element-controls,
+.canvas-element.selected .element-controls {
+  opacity: 1;
+}
+
+.control-btn {
+  width: 32px;
+  height: 32px;
+  border: 2px solid white;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: bold;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.duplicate-btn {
+  background: #10b981;
+  color: white;
+}
+
+.duplicate-btn:hover {
+  background: #059669;
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.4);
+}
+
+.delete-btn {
+  background: #ef4444;
+  color: white;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(239, 68, 68, 0.4);
+}
+
+.control-btn:active {
+  transform: scale(0.95);
+}
+
+.control-btn svg {
+  width: 12px;
+  height: 12px;
+}
+
+/* ========================================
+   RIGHT SIDEBAR
+======================================== */
+.right-sidebar {
+  width: 300px;
+  background: #ffffff;
+  border-left: 1px solid #e5e7eb;
+  overflow-y: auto;
+}
+
+.properties-panel {
+  padding: 24px;
+}
+
+.properties-panel h3 {
+  margin: 0 0 20px 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.property-group {
+  margin-bottom: 20px;
+}
+
+.property-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+}
+
+.input-group {
+  display: flex;
+  gap: 8px;
+}
+
+.input-group input {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+
+.input-group input:focus {
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.1);
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+@media (max-width: 1200px) {
+  .content-panel {
+    width: 250px;
+  }
+  
+  .right-sidebar {
+    width: 250px;
+  }
+}
+
+@media (max-width: 768px) {
+  .canva-header {
+    padding: 8px 16px;
+  }
+  
+  .header-left {
+    gap: 16px;
+  }
+  
+  .logo {
+    font-size: 16px;
+    padding-right: 16px;
+  }
+  
+  .project-name {
+    min-width: 150px;
+  }
+  
+  .left-sidebar {
+    width: 60px;
+  }
+  
+  .tool-btn {
+    padding: 12px 4px;
+  }
+  
+  .tool-btn span {
+    font-size: 10px;
+  }
+  
+  .content-panel {
+    width: 200px;
+  }
+  
+  .right-sidebar {
+    width: 200px;
+  }
+  
+  .canvas {
+    width: 600px;
+    height: 450px;
+  }
+}
+
+@media (max-width: 480px) {
+  .canva-body {
+    flex-direction: column;
+  }
+  
+  .left-sidebar {
+    width: 100%;
+    height: 80px;
+    flex-direction: row;
+    padding: 8px 16px;
+    overflow-x: auto;
+  }
+  
+  .tool-section {
+    flex-direction: row;
+    gap: 16px;
+  }
+  
+  .content-panel,
+  .right-sidebar {
+    width: 100%;
+    height: 200px;
+  }
+  
+  .canvas-container {
+    padding: 20px;
+  }
+  
+  .canvas {
+    width: 100%;
+    height: 300px;
+  }
+}
+
+/* ========================================
+   ANIMATIONS
+======================================== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.panel-content {
+  animation: fadeIn 0.3s ease;
+}
+
+/* ========================================
+   ACCESSIBILITY
+======================================== */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Focus states */
+.tool-btn:focus-visible,
+.header-btn:focus-visible,
+.template-card:focus-visible,
+.text-style-btn:focus-visible,
+.image-card:focus-visible,
+.shape-btn:focus-visible {
+  outline: 2px solid #7c3aed;
+  outline-offset: 2px;
+}
+
+/* High contrast mode */
+@media (prefers-contrast: high) {
+  .canva-header {
+    background: #000000;
+    border-bottom: 2px solid #ffffff;
+  }
+  
+  .left-sidebar,
+  .content-panel,
+  .right-sidebar {
+    background: #ffffff;
+    border-color: #000000;
+  }
+  
+  .canvas {
+    border: 2px solid #000000;
+  }
+}
+/* ========================================
+   CANVAS EMPTY STATE
+======================================== */
+.canvas-empty-state {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #9ca3af;
+  pointer-events: none;
+}
+
+.canvas-empty-state svg {
+  margin-bottom: 16px;
+  opacity: 0.5;
+}
+
+.canvas-empty-state h3 {
+  margin: 0 0 8px 0;
+  font-size: 24px;
+  font-weight: 600;
+  color: #6b7280;
+}
+
+.canvas-empty-state p {
+  margin: 0;
+  font-size: 16px;
+  color: #9ca3af;
+}
+
+/* ========================================
+   ENHANCED INTERACTIONS
+======================================== */
+
+/* Disabled button states */
+.header-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.header-btn:disabled:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: none;
+}
+
+/* Canvas element dragging states */
+.canvas-element.dragging {
+  z-index: 1000;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+/* Enhanced element selection */
+.canvas-element.selected {
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 2px rgba(124, 58, 237, 0.2);
+}
+
+.canvas-element.selected::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  border: 2px solid #7c3aed;
+  border-radius: 4px;
+  pointer-events: none;
+}
+
+/* Property panel enhancements */
+.property-group input[type="color"] {
+  width: 100%;
+  height: 40px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  cursor: pointer;
+  padding: 0;
+}
+
+.property-group input[type="color"]::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+
+.property-group input[type="color"]::-webkit-color-swatch {
+  border: none;
+  border-radius: 4px;
+}
+
+/* Template loading animation */
+.template-card.loading {
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+.template-card.loading::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(124, 58, 237, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Smooth transitions for all interactive elements */
+.tool-btn,
+.template-card,
+.image-card,
+.shape-btn,
+.text-style-btn,
+.canvas-element {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Enhanced hover effects */
+.tool-btn:hover {
+  transform: translateY(-1px);
+}
+
+.template-card:hover,
+.image-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Loading states */
+.panel-content.loading {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+/* Success states */
+.save-status.success {
+  animation: successPulse 0.6s ease-out;
+}
+
+@keyframes successPulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+/* Error states */
+.canvas-element.error {
+  border-color: #ef4444;
+  animation: errorShake 0.5s ease-in-out;
+}
+
+@keyframes errorShake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-2px); }
+  75% { transform: translateX(2px); }
+}
+
+/* Context menu (future enhancement) */
+.context-menu {
+  position: fixed;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  padding: 8px 0;
+  z-index: 2000;
+  min-width: 150px;
+}
+
+.context-menu-item {
+  padding: 8px 16px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #374151;
+  transition: background-color 0.2s ease;
+}
+
+.context-menu-item:hover {
+  background: #f3f4f6;
+}
+
+.context-menu-item.danger {
+  color: #ef4444;
+}
+
+.context-menu-item.danger:hover {
+  background: #fef2f2;
+}
+
+/* Grid and snap indicators */
+.canvas.show-grid {
+  background-image: 
+    linear-gradient(rgba(0, 0, 0, 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 0, 0, 0.1) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Selection box for multi-select */
+.selection-box {
+  position: absolute;
+  border: 2px dashed #7c3aed;
+  background: rgba(124, 58, 237, 0.1);
+  pointer-events: none;
+  z-index: 999;
+}
+
+/* Keyboard shortcuts indicator */
+.keyboard-shortcuts {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background: rgba(0, 0, 0, 0.8);
+  color: white;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 12px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.keyboard-shortcuts.show {
+  opacity: 1;
+}
+
+/* Performance optimizations */
+.canvas-element {
+  will-change: transform;
+}
+
+.canvas {
+  will-change: transform;
+}
+
+/* Print styles */
+@media print {
+  .canva-header,
+  .left-sidebar,
+  .content-panel,
+  .right-sidebar,
+  .canvas-toolbar {
+    display: none !important;
+  }
+  
+  .canvas-area {
+    width: 100% !important;
+    height: 100% !important;
+  }
+  
+  .canvas {
+    transform: none !important;
+    box-shadow: none !important;
+    width: 100% !important;
+    height: 100% !important;
+  }
+  
+  .canvas-element {
+    border: none !important;
+    box-shadow: none !important;
+  }
+  
+  .element-controls {
+    display: none !important;
+  }
+}
+/* ========================================
+   TEXT EDITING ENHANCEMENTS
+======================================== */
+
+/* Text element specific styles */
+.canvas-element[data-type="text"] {
+  cursor: text !important;
+}
+
+.canvas-element[data-type="text"]:hover {
+  border-color: #7c3aed;
+  background: rgba(124, 58, 237, 0.05);
+}
+
+.canvas-element[data-type="text"].selected {
+  background: rgba(124, 58, 237, 0.1);
+}
+
+/* Text editing states */
+.canvas-element [contenteditable="true"] {
+  cursor: text;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.canvas-element [contenteditable="true"]:focus {
+  background: rgba(124, 58, 237, 0.1);
+  box-shadow: inset 0 0 0 2px rgba(124, 58, 237, 0.3);
+}
+
+.canvas-element [contenteditable="true"]:hover {
+  background: rgba(124, 58, 237, 0.05);
+}
+
+/* Text placeholder styling */
+.canvas-element [contenteditable="true"]:empty::before {
+  content: "Click to edit text";
+  color: #9ca3af;
+  font-style: italic;
+}
+
+/* Prevent text selection on canvas except for text elements */
+.canvas {
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+
+.canvas-element [contenteditable="true"] {
+  user-select: text;
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  -ms-user-select: text;
+}
+
+/* Text editing cursor */
+.canvas-element [contenteditable="true"] * {
+  cursor: text;
+}
+
+/* Better text selection visibility */
+.canvas-element [contenteditable="true"]::selection {
+  background: rgba(124, 58, 237, 0.3);
+  color: inherit;
+}
+
+.canvas-element [contenteditable="true"]::-moz-selection {
+  background: rgba(124, 58, 237, 0.3);
+  color: inherit;
+}
+
+/* Text editing instructions */
+.text-edit-hint {
+  position: absolute;
+  top: -30px;
+  left: 0;
+  background: rgba(0, 0, 0, 0.8);
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+  z-index: 1001;
+}
+
+.canvas-element[data-type="text"]:hover .text-edit-hint {
+  opacity: 1;
+}
+
+/* Improved text element borders */
+.canvas-element[data-type="text"] {
+  border: 2px dashed transparent;
+}
+
+.canvas-element[data-type="text"]:hover {
+  border-color: rgba(124, 58, 237, 0.5);
+}
+
+.canvas-element[data-type="text"].selected {
+  border-color: #7c3aed;
+  border-style: solid;
+}
+
+/* Text formatting toolbar (future enhancement) */
+.text-formatting-toolbar {
+  position: absolute;
+  top: -50px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  display: flex;
+  gap: 4px;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+  z-index: 1002;
+}
+
+.canvas-element[data-type="text"].selected .text-formatting-toolbar {
+  opacity: 1;
+  visibility: visible;
+}
+
+.text-format-btn {
+  padding: 4px 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  background: white;
+  cursor: pointer;
+  font-size: 12px;
+  transition: all 0.2s ease;
+}
+
+.text-format-btn:hover {
+  background: #f3f4f6;
+  border-color: #7c3aed;
+}
+
+.text-format-btn.active {
+  background: #7c3aed;
+  color: white;
+  border-color: #7c3aed;
+}
+/* ========================================
+   TEXT EDITING VISUAL FEEDBACK
+======================================== */
+
+/* Text element editing state */
+.canvas-element[data-type="text"] [contenteditable="true"]:focus {
+  background: rgba(124, 58, 237, 0.1) !important;
+  box-shadow: inset 0 0 0 2px rgba(124, 58, 237, 0.5) !important;
+  border-radius: 4px;
+}
+
+/* Text element hover state */
+.canvas-element[data-type="text"]:hover {
+  background: rgba(124, 58, 237, 0.05);
+  border-radius: 4px;
+}
+
+/* Better text cursor */
+.canvas-element[data-type="text"] [contenteditable="true"] {
+  caret-color: #7c3aed;
+}
+
+/* Text selection styling */
+.canvas-element[data-type="text"] [contenteditable="true"]::selection {
+  background: rgba(124, 58, 237, 0.3);
+  color: inherit;
+}
+
+/* Placeholder text styling */
+.canvas-element[data-type="text"] [contenteditable="true"]:empty::before {
+  content: "Click to edit text";
+  color: #9ca3af;
+  font-style: italic;
+  opacity: 0.7;
+}
+
+/* Text editing instructions */
+.text-instructions {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: rgba(124, 58, 237, 0.9);
+  color: white;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.3s ease;
+  pointer-events: none;
+  z-index: 1000;
+}
+
+.text-instructions.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Enhanced text element borders */
+.canvas-element[data-type="text"] {
+  border: 2px dashed transparent;
+  transition: all 0.2s ease;
+}
+
+.canvas-element[data-type="text"]:hover {
+  border-color: rgba(124, 58, 237, 0.4);
+  border-style: dashed;
+}
+
+.canvas-element[data-type="text"].selected {
+  border-color: #7c3aed;
+  border-style: solid;
+}
+
+/* Text element active editing state */
+.canvas-element[data-type="text"].editing {
+  border-color: #7c3aed;
+  border-style: solid;
+  background: rgba(124, 58, 237, 0.05);
+}
+
+/* Improved text element sizing */
+.canvas-element[data-type="text"] {
+  min-width: 50px;
+  min-height: 30px;
+}
+
+/* Text overflow handling */
+.canvas-element[data-type="text"] [contenteditable="true"] {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  word-wrap: break-word;
+  hyphens: auto;
+}
+
+/* Better text alignment */
+.canvas-element[data-type="text"] [contenteditable="true"] {
+  direction: ltr !important;
+  text-align: center;
+  line-height: 1.4;
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+  font-weight: inherit;
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  padding: 8px;
+  box-sizing: border-box;
+  overflow: hidden;
+  word-wrap: break-word;
+  white-space: pre-wrap;
+}
+
+/* Text element resize handles */
+.canvas-element[data-type="text"].selected::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  right: -4px;
+  width: 12px;
+  height: 12px;
+  background: #7c3aed;
+  border: 2px solid white;
+  border-radius: 50%;
+  cursor: se-resize;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Text formatting hints */
+.text-format-hint {
+  position: absolute;
+  bottom: -35px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.8);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+  z-index: 1001;
+}
+
+.canvas-element[data-type="text"].selected .text-format-hint {
+  opacity: 1;
+}
+
+/* Smooth text transitions */
+.canvas-element[data-type="text"] [contenteditable="true"] {
+  transition: all 0.2s ease;
+}
+
+/* Focus ring for accessibility */
+.canvas-element[data-type="text"] [contenteditable="true"]:focus-visible {
+  outline: 3px solid rgba(124, 58, 237, 0.5);
+  outline-offset: 2px;
+}
+/* ========================================
+   ENHANCED ELEMENT INTERACTIONS
+======================================== */
+
+/* Better hover states for different element types */
+.canvas-element[data-type="text"]:hover {
+  background: rgba(124, 58, 237, 0.05);
+  border-color: rgba(124, 58, 237, 0.6);
+  border-style: dashed;
+}
+
+.canvas-element[data-type="image"]:hover {
+  border-color: #10b981;
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.2);
+}
+
+.canvas-element[data-type="shape"]:hover {
+  border-color: #f59e0b;
+  box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.2);
+}
+
+/* Selected states for different element types */
+.canvas-element[data-type="text"].selected {
+  border-color: #7c3aed;
+  background: rgba(124, 58, 237, 0.1);
+}
+
+.canvas-element[data-type="image"].selected {
+  border-color: #10b981;
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.3);
+}
+
+.canvas-element[data-type="shape"].selected {
+  border-color: #f59e0b;
+  box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.3);
+}
+
+/* Element type indicators */
+.canvas-element::before {
+  content: '';
+  position: absolute;
+  top: -8px;
+  left: -8px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+  z-index: 99;
+  font-size: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+}
+
+.canvas-element[data-type="text"]::before {
+  background: #7c3aed;
+  content: 'T';
+}
+
+.canvas-element[data-type="image"]::before {
+  background: #10b981;
+  content: 'I';
+}
+
+.canvas-element[data-type="shape"]::before {
+  background: #f59e0b;
+  content: 'S';
+}
+
+.canvas-element:hover::before,
+.canvas-element.selected::before {
+  opacity: 1;
+}
+
+/* Improved control button positioning for different screen sizes */
+@media (max-width: 768px) {
+  .element-controls {
+    top: -12px;
+    right: -12px;
+    gap: 4px;
+  }
+  
+  .control-btn {
+    width: 28px;
+    height: 28px;
+  }
+  
+  .control-btn svg {
+    width: 10px;
+    height: 10px;
+  }
+}
+
+/* Touch-friendly controls for mobile */
+@media (max-width: 480px) {
+  .element-controls {
+    opacity: 1; /* Always show on mobile */
+  }
+  
+  .control-btn {
+    width: 36px;
+    height: 36px;
+  }
+  
+  .control-btn svg {
+    width: 14px;
+    height: 14px;
+  }
+}
+
+/* Keyboard shortcut hints */
+.keyboard-hint {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background: rgba(0, 0, 0, 0.8);
+  color: white;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 12px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+  z-index: 1000;
+}
+
+.keyboard-hint.show {
+  opacity: 1;
+}
+
+/* Element selection ring animation */
+@keyframes selectionRing {
+  0% {
+    box-shadow: 0 0 0 0 rgba(124, 58, 237, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 6px rgba(124, 58, 237, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(124, 58, 237, 0);
+  }
+}
+
+.canvas-element.selected {
+  animation: selectionRing 1.5s ease-out;
+}
+
+/* Smooth element transitions */
+.canvas-element {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.canvas-element:hover {
+  transform: translateZ(0) scale(1.01);
+}
+
+.canvas-element.selected {
+  transform: translateZ(0) scale(1.02);
+}
+
+/* Prevent transforms on text elements to avoid text reversal */
+.canvas-element[data-type="text"]:hover {
+  transform: none !important;
+}
+
+.canvas-element[data-type="text"].selected {
+  transform: none !important;
+}
+
+.canvas-element[data-type="text"] {
+  transform: none !important;
+}
+
+/* Control button tooltips */
+.control-btn {
+  position: relative;
+}
+
+.control-btn::after {
+  content: attr(title);
+  position: absolute;
+  bottom: -35px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.8);
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+  z-index: 1001;
+}
+
+.control-btn:hover::after {
+  opacity: 1;
+}
+/* ========================================
+   TEXT RENDERING FIXES - SIMPLIFIED
+======================================== */
+
+/* Complete reset for text elements to prevent any interference */
+.canvas-element[data-type="text"] [contenteditable="true"] {
+  /* Reset all properties that could interfere */
+  all: unset;
+  
+  /* Basic layout */
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  padding: 8px !important;
+  box-sizing: border-box !important;
+  
+  /* Text properties */
+  direction: ltr !important;
+  text-align: center !important;
+  unicode-bidi: normal !important;
+  writing-mode: horizontal-tb !important;
+  text-orientation: mixed !important;
+  
+  /* Font and appearance */
+  font-family: inherit !important;
+  font-size: inherit !important;
+  color: inherit !important;
+  font-weight: inherit !important;
+  line-height: 1.4 !important;
+  
+  /* Text behavior */
+  word-wrap: break-word !important;
+  white-space: pre-wrap !important;
+  overflow: hidden !important;
+  
+  /* Interaction */
+  cursor: text !important;
+  user-select: text !important;
+  outline: none !important;
+  
+  /* Prevent any transforms */
+  transform: none !important;
+  -webkit-transform: none !important;
+  -moz-transform: none !important;
+  -ms-transform: none !important;
+  -o-transform: none !important;
+  
+  /* Text rendering */
+  text-rendering: optimizeLegibility !important;
+  -webkit-font-smoothing: antialiased !important;
+  -moz-osx-font-smoothing: grayscale !important;
+}
+
+/* Ensure text flows correctly during input */
+.canvas-element[data-type="text"] [contenteditable="true"]:focus {
+  direction: ltr !important;
+  unicode-bidi: normal !important;
+  text-align: center !important;
+}
+
+/* Remove any parent transforms that could affect text */
+.canvas-element[data-type="text"] {
+  transform: none !important;
+  -webkit-transform: none !important;
+  -moz-transform: none !important;
+  -ms-transform: none !important;
+  -o-transform: none !important;
+}
+
+.canvas-element[data-type="text"]:hover,
+.canvas-element[data-type="text"].selected,
+.canvas-element[data-type="text"].editing {
+  transform: none !important;
+  -webkit-transform: none !important;
+  -moz-transform: none !important;
+  -ms-transform: none !important;
+  -o-transform: none !important;
+}
+
+/* Ensure all child elements also follow LTR */
+.canvas-element[data-type="text"] [contenteditable="true"] * {
+  direction: ltr !important;
+  unicode-bidi: normal !important;
+  transform: none !important;
+}
+/* ========================================
+   SIMPLE TEXT INPUT FIX
+======================================== */
+
+/* Force normal text input behavior */
+.canvas-element[data-type="text"] [contenteditable="true"] {
+  /* Critical: Use simple block display */
+  display: block !important;
+  
+  /* Critical: Force LTR text direction */
+  direction: ltr !important;
+  unicode-bidi: normal !important;
+  
+  /* Critical: No transforms whatsoever */
+  transform: none !important;
+  
+  /* Critical: Simple text alignment */
+  text-align: center !important;
+  
+  /* Critical: Normal text flow */
+  writing-mode: horizontal-tb !important;
+  
+  /* Layout */
+  width: 100% !important;
+  height: 100% !important;
+  padding: 8px !important;
+  box-sizing: border-box !important;
+  
+  /* Text properties */
+  word-wrap: break-word !important;
+  white-space: pre-wrap !important;
+  overflow: hidden !important;
+  line-height: 1.4 !important;
+  
+  /* Interaction */
+  cursor: text !important;
+  outline: none !important;
+  user-select: text !important;
+}
+
+/* Ensure text input works correctly */
+.canvas-element[data-type="text"] [contenteditable="true"]:focus,
+.canvas-element[data-type="text"] [contenteditable="true"]:active {
+  direction: ltr !important;
+  unicode-bidi: normal !important;
+  text-align: center !important;
+}
+
+/* Remove all transforms from text elements */
+.canvas-element[data-type="text"],
+.canvas-element[data-type="text"]:hover,
+.canvas-element[data-type="text"].selected {
+  transform: none !important;
+}
